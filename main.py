@@ -1,1 +1,1 @@
-print("It's been looping in my headphones so long the singer sounds exhausted, but I still hit repeat like the chorus is medicine.")
+print("The song that looped longest in my headphones is the one that kept me company through every long night home.")
